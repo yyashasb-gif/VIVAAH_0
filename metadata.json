@@ -1,0 +1,6 @@
+{
+  "name": "VIVAAH",
+  "description": "Turning Wedding Gifts Into Meaningful Memories — AI-powered wedding gifting agent platform for Indian weddings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

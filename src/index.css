@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-ivory: #FAF7F2;
+  --color-cream: #F3EDE2;
+  --color-burgundy: #6B1D2F;
+  --color-burgundy-dark: #4F1321;
+  --color-gold: #B68D40;
+  --color-gold-light: #E8D9B8;
+  --color-ink: #1F1A17;
+  --color-muted: #6B5F57;
+  --color-hairline: #E6DDD0;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #FAF7F2;
+    color: #1F1A17;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle traditional Indian lotus-jaali geometric lattice for editorial dividers */
+.jaali-border {
+  background-image: radial-gradient(circle, rgba(182, 141, 64, 0.25) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
